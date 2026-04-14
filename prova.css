@@ -1,0 +1,12 @@
+body {
+    font-family: Arial;
+}
+
+li {
+    margin: 5px;
+}
+
+.feito {
+    text-decoration: line-through;
+    color: gray;
+}

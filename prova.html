@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<link rel="stylesheet" href="prova.css">
+<link rel="stylesheet" href="prova.js">
+<meta charset="UTF-4">
+<html>
+    <head>
+        <H1>Cadastro Tarefa</H1>
+        <br><br>
+    </head>
+    <body>
+        <br><br>
+        <label for="Tarefa">Insira o texto aqui</label>
+        <input type="text">
+    <button class="botao1">Enviar</button>
+    <br><br>
+<li> tarefa 1 </li>
+<li> tarefa 2 </li>
+
+    </body>
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Lista de Tarefas</h2>
+
+<input type="text" id="tarefa">
+<button onclick="adicionar()">Adicionar</button>
+
+<ul id="lista"></ul>
+
+<script>
+function adicionar() {
+    var texto = document.getElementById("tarefa").value;
+
+    if (texto == "") return;
+
+    var li = document.createElement("li");
+
+    li.innerHTML = texto + 
+    " <button onclick='remover(this)'>X</button>";
+
+    li.onclick = function() {
+        li.classList.toggle("feito");
+    }
+
+    document.getElementById("lista").appendChild(li);
+
+    document.getElementById("tarefa").value = "";
+}
+
+function remover(botao) {
+    botao.parentElement.remove();
+}
+</script>
+
+</body>
+</html>
